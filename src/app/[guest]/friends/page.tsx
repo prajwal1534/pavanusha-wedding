@@ -13,5 +13,5 @@ export default async function SangeetPage({ params }: Props) {
     .replace(/-/g, ' ')
     .replace(/\b\w/g, (char) => char.toUpperCase());
 
-  return <InvitationPage guestName={guestName} office />;
+  return <InvitationPage guestName={guestName} friends />;
 }

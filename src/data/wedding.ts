@@ -6,7 +6,7 @@ export const wedding = {
   month: 'December',
   year: '2026',
   weekday: 'Sunday',
-  ceremonyTime: '11:00 AM Onwards',
+  ceremonyTime: 'Muhurtam 11:00 AM & Reception 1 PM onwards',
   venue: 'Holiday Village Resort',
   address:
     '35, 9th Mile, Holiday Village Road Kanakapura, Road, Vajarahalli Village, Mallasandra, Karnataka 560109',

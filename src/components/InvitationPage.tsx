@@ -16,11 +16,11 @@ import { createCalendarUrl } from '@/lib/calendar';
 export function InvitationPage({
   guestName,
   includeSangeet = false,
-  office = false,
+  friends = false,
 }: {
   guestName: string;
   includeSangeet?: boolean;
-  office?: boolean;
+  friends?: boolean;
 }) {
   const [invitationOpened, setInvitationOpened] = useState(false);
   const [playMusic, setPlayMusic] = useState<(() => Promise<void>) | null>(null);
@@ -175,7 +175,7 @@ export function InvitationPage({
               </div>
             </section>
 
-            {(includeSangeet || office) && (
+            {(includeSangeet || friends) && (
 
             <section className="section story-section" id="story">
               <RevealOnScroll>
